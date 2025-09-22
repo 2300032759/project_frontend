@@ -1,0 +1,59 @@
+/* Space between Login and Signup buttons in home page */
+.button-group {
+  display: flex;
+  gap: 15px; /* Space between buttons */
+}
+
+/* User icon styles */
+.user-icon-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+
+.user-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #007bff;
+}
+
+/* Footer styling */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px 0;
+}
+
+/* Home container adjustments */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  min-height: calc(100vh - 60px - 40px); /* Account for navbar and footer */
+  padding: 60px 80px;
+  background: url("/home1.jpg") left center/cover no-repeat;
+  color: white;
+  position: relative;
+}
+
+.home-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.home-container > * {
+  position: relative;
+  z-index: 2;
+}
+
